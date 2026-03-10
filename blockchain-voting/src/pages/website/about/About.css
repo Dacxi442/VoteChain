@@ -1,0 +1,115 @@
+/* Reset default margins and paddings */
+body, html {
+  margin: 0;
+  padding: 0;
+  background-color: #0d0d0d;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Overall Page Styling */
+.about-page {
+  color: #ffffff;
+  background: linear-gradient(360deg, #000000,#37036b,#000000);
+  padding-bottom: 20px;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(250deg,  #000000,#37036b,#000000);
+  padding: 80px 20px;
+}
+
+.hero-content {
+  padding-top: 30px;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  text-shadow: 0px 0px 10px #ff00ff;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #ddd;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 12px 30px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #0d0d0d;
+  background: #00ff88;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s ease-in-out;
+  box-shadow: 0px 0px 10px #00ff88;
+}
+
+.cta-btn:hover {
+  background: #008f5f;
+  box-shadow: 0px 0px 20px #00ff88;
+}
+
+/* Main Content Area */
+.main-content {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* Section Styles */
+.content-section {
+  margin-bottom: 40px;
+}
+
+.section-heading {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #00ff88;
+  text-transform: uppercase;
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+.section-content {
+  font-size: 1rem;
+  color: #cccccc;
+  line-height: 1.6;
+  text-align: left;
+}
+
+/* Styled Divider */
+.section-divider {
+  border: none;
+  border-top: 2px solid #00ff88;
+  margin: 30px 0;
+}
+
+/* Remove the divider in the last section to avoid extra whitespace */
+.content-section:last-of-type .section-divider {
+  display: none;
+}
+
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+  .section-heading {
+    font-size: 1.8rem;
+  }
+  .section-content {
+    font-size: 0.95rem;
+  }
+}

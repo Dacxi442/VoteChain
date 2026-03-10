@@ -1,0 +1,161 @@
+/* Overall body styling and reset */
+body {
+  background: #121212;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow: hidden;
+
+}
+
+/* Full-width container with a linear gradient background */
+.sign-up-container {
+  height: 100vh;
+  width: 100%;
+  background: linear-gradient(150deg, #000000, #090938);
+  position: relative;
+}
+
+/* Card styling with a dark gradient background and fade-in animation */
+.sign-up-card {
+  border-radius: 10px;
+  background: linear-gradient(90deg, #000000, #01013b, #000000) !important;
+  border: 2px solid orange !important; 
+  color: #fff;
+  opacity: 0;
+  animation: fadeIn 3s forwards;
+  width: 70%;
+  height: 50%;
+}
+
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+/* Header styling */
+.sign-up-card h3 {
+  color: #8a2be2;
+  text-shadow: 0 0 10px rgba(138, 43, 226, 0.8);
+}
+
+/* Input group styling */
+.input-group-text {
+  background: transparent;
+  border: 1px solid #8a2be2;
+  color: #8a2be2;
+}
+
+/* Force input styling for clarity */
+.form-control {
+  background: #222 !important;
+  color: #fff !important;
+  border: 1px solid #8a2be2 !important;
+  caret-color: #fff !important;
+  font-size: 1rem !important;
+}
+
+.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.7) !important;
+}
+
+/* Styling for toggle icons in password fields */
+.toggle-icon {
+  cursor: pointer;
+  background: transparent;
+  border: 1px solid #8a2be2;
+  color: #8a2be2;
+}
+
+/* Divider styling */
+.divider {
+  text-align: center;
+  margin: 20px 0;
+  position: relative;
+}
+
+.divider span {
+  background-color: #000; /* Matches container’s base */
+  padding: 0 10px;
+  position: relative;
+  z-index: 1;
+  color: #fff;
+}
+
+.divider::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: #8a2be2;
+  z-index: 0;
+}
+
+/* Styling for the sign-in option */
+.signin-option {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.signin-option span {
+  color: #fff;
+}
+
+.signin-option a {
+  text-decoration: none;
+  color: #8a2be2;
+  font-weight: 500;
+}
+
+/* Button styling */
+.btn-primary {
+  background: linear-gradient(45deg, #8a2be2, #6a0dad);
+  border: none;
+  box-shadow: 0 0 15px rgba(138, 43, 226, 0.8);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(45deg, #6a0dad, #8a2be2);
+  box-shadow: 0 0 20px rgba(138, 43, 226, 1);
+}
+
+.input-group-text {
+  background-color: #212529;
+  color: #0f0;
+  border-color: #0f0;
+}
+input::placeholder,
+select {
+  color: #ccc;
+}
+.terms-checkbox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+
+.terms-checkbox .form-check-input {
+  margin-right: 8px; /* Adjust the space between checkbox and label */
+}
+
+.terms-label {
+  color: #fff; /* Adjust text color */
+}
+
+.terms-label a {
+  color: #007bff; /* Set link color */
+}
+
+.terms-label a:hover {
+  text-decoration: underline; /* Underline effect on hover */
+}
+.connect{
+  align-items: center;
+}

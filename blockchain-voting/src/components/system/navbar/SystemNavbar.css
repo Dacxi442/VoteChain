@@ -1,0 +1,106 @@
+/* Navbar.css */
+.custom-navbar {
+  background: rgba(26, 26, 26, 0.95);
+  -webkit-backdrop-filter:blur(10px);
+  backdrop-filter: blur(10px);
+  padding: 1.5rem 0; /* Proper vertical padding */
+  min-height: 80px; /* Fixed navbar height */
+  transition: all 0.3s ease;
+}
+
+.custom-navbar.scrolled {
+  background: rgba(26, 26, 26, 0.98);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  padding: 1rem 0; 
+}
+
+/* Logo Styling */
+.logo-brand {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2.5rem; /* Proper font size */
+  margin-right: 2rem;
+}
+
+.logo-main {
+  color: #40e0d0;
+  text-shadow: 0 0 10px rgba(64, 224, 208, 0.6);
+}
+
+.logo-accent {
+  color: #fff;
+  border: 2px solid #8a2be2;
+  padding: 0 0.5rem;
+  margin-left: 0.4rem;
+  border-radius: 4px;
+}
+
+/* Navigation Links */
+.nav-link {
+  color: #fff !important;
+  font-weight: 500;
+  font-size: 1.1rem;
+  position: relative;
+  padding: 0.8rem 1.5rem !important; /* Larger click area */
+  margin: 0 0.5rem;
+  transition: all 0.3s ease;
+}
+
+.nav-link.active {
+  color: #8a2be2 !important;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: #8a2be2;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+  left: 0;
+}
+
+/* Toggler Styling */
+.custom-toggler {
+  border-color: rgba(255, 255, 255, 0.5) !important;
+  transform: scale(1.3); /* Larger toggler */
+  margin-right: 1rem;
+}
+
+.custom-toggler .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255, 255, 255, 0.8)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* Offcanvas Styling */
+.custom-offcanvas {
+  background: rgba(26, 26, 26, 0.98) !important;
+  -webkit-backdrop-filter: blur();
+  backdrop-filter: blur(15px);
+  max-width: 300px;
+}
+
+.custom-offcanvas .nav-link {
+  font-size: 1.3rem; /* Larger mobile links */
+  padding: 1rem 1.5rem !important;
+}
+
+@media (max-width: 992px) {
+  .navbar-collapse {
+    display: none !important;
+  }
+  
+  .logo-brand {
+    font-size: 2rem; /* Maintain visibility on mobile */
+    margin-right: 1rem;
+  }
+  
+  .custom-toggler {
+    transform: scale(1.2);
+  }
+}

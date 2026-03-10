@@ -1,0 +1,74 @@
+/* Result.css */
+
+.results1-container {
+    background-color: #121212;
+    color: #f0f0f0;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 255, 0, 0.3);
+  }
+  
+  .main1-header {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #8bff00; /* Neon Green */
+    text-shadow: 0 0 10px rgba(139, 255, 0, 0.8);
+  }
+  
+  .user-vote, .total-results {
+    margin-bottom: 30px;
+  }
+  
+  h2 {
+    font-size: 1.8rem;
+    color: #d8ff00; /* Neon Yellow */
+    margin-bottom: 10px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-shadow: 0 0 8px rgba(216, 255, 0, 0.8);
+  }
+  
+  ul {
+    list-style-type: none;
+    padding-left: 0;
+  }
+  
+  li {
+    font-size: 1.2rem;
+    color: #d0f0d0;
+    padding: 10px;
+    background-color: rgba(0, 255, 0, 0.1);
+    border-radius: 5px;
+    margin-bottom: 10px;
+    box-shadow: 0 0 5px rgba(0, 255, 0, 0.3);
+  }
+  
+  li:nth-child(odd) {
+    background-color: rgba(0, 255, 0, 0.2);
+  }
+  
+  li:hover {
+    background-color: rgba(0, 255, 0, 0.3);
+    cursor: pointer;
+  }
+  
+  li strong {
+    color: #8bff00;
+  }
+  
+  @media (max-width: 768px) {
+    .main-header {
+      font-size: 2rem;
+    }
+  
+    h2 {
+      font-size: 1.5rem;
+    }
+  
+    li {
+      font-size: 1rem;
+    }
+  }
+  

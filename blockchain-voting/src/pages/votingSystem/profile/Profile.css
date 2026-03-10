@@ -1,0 +1,190 @@
+body{
+  background: #000000;
+  /* padding-bottom: 30px; */
+}
+
+/* Base Container Styles */
+.container {
+  max-width: 2000px;
+  margin: 30px auto;
+  padding-top: 20px;
+  border-radius: 50%;
+  margin-top: 80px;
+  /* padding: 3px; */
+  /* background: linear-gradient(180deg, #00ffff, #ff00ff); */
+
+}
+
+/* Main Card Container */
+.user-card-full {
+  background: #1c1c1c;
+  border-radius: 12px;
+  /* box-shadow: 0 4px 8px rgba(0, 255, 128, 0.2); */
+  padding-top: 2px;
+  color: #fff;
+  min-height: 70vh;
+  /* margin: 20px 0; */
+  margin-top: 80px;
+  padding-bottom: 20px;
+
+  transition: all 0.3s ease; /* Smooth transitions */
+  will-change: transform, box-shadow; /* Performance hint */
+}
+
+
+.user-card-full:hover {
+  box-shadow: 0 6px 12px rgba(0, 255, 128, 0.25); /* Subtler shadow */
+}
+
+/* Profile Section */
+.user-profile {
+  text-align: center;
+  padding: 20px;
+  background: #252525;
+  border-radius: 12px;
+}
+
+.profile-upload {
+  position: relative;
+  cursor: pointer;
+  display: inline-block;
+}
+
+.profile-upload:hover .upload-text {
+  visibility: visible;
+}
+
+.user-profile img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #0f0;
+  transition: 0.3s ease;
+}
+
+.user-profile img:hover {
+  transform: scale(1.1);
+}
+
+.upload-text {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  background: rgba(0,0,0,0.5);
+  padding: 2px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  visibility: hidden;
+}
+
+/* Form Elements */
+.card-block {
+  padding: 20px;
+}
+
+.form-label {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.form-control,
+.form-select {
+  background: #333;
+  border: 1px solid #555;
+  color: #fff;
+  padding: 10px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  background: #ffffff;
+  border-color: #0f0;
+  color: #fff;
+}
+
+.read-only-field {
+  background-color: #fdfdfd !important;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-style: oblique;
+  border-color: #dee6e1 !important;
+  color: #212529 !important;
+  cursor: not-allowed;
+}
+
+/* Buttons */
+.btn-connect {
+  background: #f6851b;
+  color: white;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+  transition: background 0.3s ease;
+}
+
+.btn-connect:hover {
+  background: #e2761b;
+  color: white;
+}
+
+.input-group {
+  gap: 10px;
+}
+
+.input-group button {
+  width: 100px;
+}
+
+/* Status Indicators */
+.wallet-connected {
+  color: #0f0;
+  font-size: 16px;
+  font-weight: bold;
+  display: block;
+  margin-top: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    padding: 10px;
+  }
+
+  .user-profile {
+    padding: 15px;
+  }
+
+  .form-label {
+    font-size: 12px;
+  }
+}
+
+
+
+.upload-text {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0,0,0,0.7);
+  color: white;
+  padding: 2px 8px;
+  border-radius: 15px;
+  font-size: 0.9rem;
+}
+
+.alert {
+  transition: all 0.3s ease;
+  opacity: 1;
+}
+
+.alert-danger {
+  background-color: #f8d7da;
+  border-color: #f5c6cb;
+}

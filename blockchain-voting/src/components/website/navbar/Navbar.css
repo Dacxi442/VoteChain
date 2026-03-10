@@ -1,0 +1,124 @@
+/* NavBar.css */
+.custom-navbar1 {
+  background-color: #3c3b3b;
+  padding: 0.5rem 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  /* padding-top: 50%; */
+}
+
+/* Logo Container */
+.logo-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+}
+.votechain-heading {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 3rem;
+  padding-top: 2%;
+  margin: 0;
+}
+
+.votechain-heading .vote {
+  color: #8a2be2; /* Neon purple glow */
+  text-shadow: 0 0 10px #8a2be2, 0 0 20px #8a2be2;
+}
+
+
+
+.votechain-heading .chain {
+  color: #ffffff;
+  border: 2px solid #1e3a8a; /* Dark blue border */
+  padding: 0 10px;
+  border-radius: 5px;
+  text-shadow: 0 0 5px #1e3a8a, 0 0 10px #1e3a8a;
+}
+
+/* Logo Text */
+.logo-text {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #40e0d0;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  animation: neonPulse 3s infinite ease-in-out;
+  text-shadow: 
+    0 0 10px rgba(64, 224, 208, 0.6),
+    0 0 20px rgba(64, 224, 208, 0.4),
+    0 0 30px rgba(64, 224, 208, 0.2);
+  transition: all 0.3s ease;
+}
+
+.logo-text:hover {
+  transform: scale(1.05);
+  text-shadow: 
+    0 0 20px rgba(64, 224, 208, 0.8),
+    0 0 40px rgba(64, 224, 208, 0.6),
+    0 0 60px rgba(64, 224, 208, 0.4);
+}
+
+/* Neon Pulse Animation */
+@keyframes neonPulse {
+  0%, 100% {
+    text-shadow: 
+      0 0 10px rgba(64, 224, 208, 0.6),
+      0 0 20px rgba(64, 224, 208, 0.4),
+      0 0 30px rgba(64, 224, 208, 0.2);
+  }
+  50% {
+    text-shadow: 
+      0 0 15px rgba(64, 224, 208, 0.8),
+      0 0 30px rgba(64, 224, 208, 0.6),
+      0 0 45px rgba(64, 224, 208, 0.4);
+  }
+}
+
+/* Navigation Links */
+.navbar-nav .nav-item {
+  position: relative;
+  margin: 0 0.5rem;
+}
+
+.nav-link {
+  color: #fff !important;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 0.5rem 1rem !important;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #8B5CF6 !important;
+}
+
+/* Separator between nav items */
+.navbar-nav .nav-item:not(:last-child)::after {
+  content: '|';
+  position: absolute;
+  right: -0.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: rgba(255, 255, 255, 0.3);
+}
+
+/* Login/Register Styling */
+.login-link {
+  color: #8B5CF6 !important;
+  font-weight: 600;
+}
+
+.login-link:hover {
+  color: #9f75ff !important;
+}
+
+/* Mobile Toggle Button */
+.navbar-toggler {
+  border: 1px solid rgba(255, 255, 255, 0.3) !important;
+  padding: 0.25rem 0.5rem;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none !important;
+}
+

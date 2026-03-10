@@ -1,0 +1,111 @@
+
+body {
+  background-color: #0d0d0d;
+  color: #f0f0f0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Container */
+.container {
+  background-color: #131313;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(138, 43, 226, 0.3);
+}
+
+/* Title */
+.election-title,
+h2,
+h4 {
+  color: #d100ff; /* Neon purple */
+  text-shadow: 0 0 10px #d100ff, 0 0 20px #7000aa;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Candidate card */
+.card {
+  background: #1a1a1a;
+  border: 2px solid transparent;
+  border-radius: 15px;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 0 10px rgba(0, 204, 255, 0.2);
+}
+
+.card:hover {
+  transform: scale(1.03);
+  border: 2px solid #00f0ff;
+  box-shadow: 0 0 15px #00f0ff;
+}
+
+/* Image container and image */
+.card-img-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 15px;
+  backgroung: gray;
+}
+
+.candidate-image {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #7000ff;
+  box-shadow: 0 0 10px #7000ff;
+}
+
+/* Candidate Name & Text */
+.card-title {
+  color: #ffffff;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.card-subtitle {
+  color: #adadad;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.card-text {
+  text-align: center;
+  color: #00f0ff;
+  font-weight: bold;
+}
+
+/* Spinner / Loading */
+.spinner-border {
+  color: #00f0ff;
+}
+
+.mt-3,
+.mb-3,
+.mb-5 {
+  color: #d100ff;
+}
+
+/* Alert Box */
+.alert-danger {
+  background-color: rgba(255, 0, 120, 0.15);
+  border: 1px solid #ff00d4;
+  color: #ff71e1;
+}
+
+.alert h4 {
+  color: #ff71e1;
+}
+
+.btn-warning {
+  background-color: #ff00d4;
+  border-color: #ff00d4;
+  color: #ffffff;
+  font-weight: bold;
+  box-shadow: 0 0 10px #ff00d4;
+}
+
+.btn-warning:hover {
+  background-color: #d100ff;
+  border-color: #d100ff;
+}

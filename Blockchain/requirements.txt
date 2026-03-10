@@ -1,0 +1,10 @@
+# Blockchain - Smart Contract Dependencies
+
+# Primary Dependency
+hardhat==2.26.1
+
+# Supporting Libraries
+@nomiclabs/hardhat-ethers==2.2.3
+ethers==5.8.0
+dotenv==16.5.0
+

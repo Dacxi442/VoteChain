@@ -1,0 +1,117 @@
+body{
+  background: #4e73df;
+  overflow-x:inherit;
+  width: 100%;
+  margin-right: 80px;
+  padding: 0;
+}
+
+
+
+/* Add these styles to your CSS file */
+.wallet-address {
+  font-family: monospace;
+  font-size: 0.8rem;
+}
+
+.verified-chip {
+  border-color: #4caf50;
+  color: #4caf50;
+}
+
+.unverified-chip {
+  border-color: #f44336;
+  color: #f44336;
+}
+
+.disabled-button {
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.progress-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.truncate {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 120px;
+  display: inline-block;
+}
+/* Enhanced Table Borders */
+#datatablesSimple {
+    border-collapse: collapse !important;
+}
+
+#datatablesSimple th,
+#datatablesSimple td {
+    border: 1px solid #e3e6f0 !important;
+}
+
+#datatablesSimple thead th {
+    border-bottom: 2px solid #e3e6f0 !important;
+}
+
+/* Pagination Styling */
+.dataTable-pagination li {
+    margin: 0 3px;
+}
+
+.dataTable-pagination a {
+    color: #4e73df;
+    border: 1px solid #dddfeb;
+    border-radius: 3px;
+    padding: 6px 12px;
+}
+
+.dataTable-pagination a:hover {
+    background: #4e73df;
+    color: white;
+    border-color: #4e73df;
+}
+
+.dataTable-pagination .active a {
+    background: #4e73df;
+    color: white !important;
+    border-color: #4e73df;
+}
+/* Main content area adjustments */
+.MuiBox-root {
+  transition: margin-left 0.3s ease;
+}
+
+/* Table styling */
+.MuiTable-root {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.MuiTableCell-root {
+  border-bottom: 1px solid rgba(224, 224, 224, 0.5);
+}
+
+.MuiTableRow-root:hover {
+  background-color: rgba(0, 0, 0, 0.04);
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .MuiBox-root {
+    margin-left: 0;
+    width: 100%;
+  }
+  
+  .MuiToolbar-root {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .MuiTextField-root {
+    margin-top: 1rem;
+    width: 100% !important;
+  }
+}

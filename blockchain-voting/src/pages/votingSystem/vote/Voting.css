@@ -1,0 +1,212 @@
+html, body {
+  height: 100%;
+  overflow-x: hidden; /* Prevent horizontal scrolling */
+  overflow-y: auto; /* Allow vertical scrolling */
+}
+/* ====== Base Styles ====== */
+.voting-interface {
+  background-color: #1a1a2e;
+  color: #e0e0e0;
+  padding: 2rem 0;
+  min-height: 100vh;
+}
+
+/* ====== Category Sections ====== */
+.category-section {
+  background-color: #1c1c2b;
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 3rem;
+  box-shadow: 0 4px 20px rgba(0, 255, 149, 0.1);
+}
+
+/* ====== Position Groups ====== */
+.position-title {
+  color: #00c4ff;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.candidate-row {
+  margin-bottom: 2rem;
+  justify-content: center;
+}
+
+/* ====== Candidate Cards ====== */
+.candidate-card {
+  background-color: #252538;
+  border: 2px solid transparent;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  height: auto; /* Allow height to adjust based on content */
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  width: 280px; /* Set a fixed width for the card */
+  margin: 0 1rem 2rem 1rem; /* Space between cards */
+  padding-bottom: 1rem; /* Space for text */
+  text-align: center;
+}
+
+.candidate-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 255, 149, 0.3);
+  border-color: #00ff95;
+}
+
+.candidate-card.selected {
+  border-color: #00ff95;
+  background-color: rgba(0, 255, 149, 0.1);
+  box-shadow: 0 0 15px rgba(0, 255, 149, 0.5);
+}
+
+.card-img-container {
+  height: 180px; /* Set a fixed height for the image container */
+  overflow: hidden;
+  border-bottom: 1px solid #333;
+}
+
+.candidate-image {
+  width: 100%;
+  height: 100%; /* Ensure the image covers the container */
+  object-fit: cover; /* Ensures image is properly cropped */
+  transition: transform 0.3s ease;
+  border-radius: 8px 8px 0 0; /* Rounded corners for the image */
+}
+
+.candidate-card:hover .candidate-image {
+  transform: scale(1.05);
+}
+
+.card-body {
+  padding: 1.25rem;
+}
+
+.card-title {
+  color: #00ff95;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.card-text {
+  color: #bbb;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+/* ====== Buttons ====== */
+.submit-button {
+  background-color: #00ff95;
+  color: #1a1a2e;
+  border: none;
+  font-weight: 600;
+  padding: 0.75rem 2.5rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.submit-button:hover {
+  background-color: #00e686;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 255, 149, 0.4);
+}
+
+.submit-button:disabled {
+  background-color: #555;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Ensure Bootstrap button styling follows theme */
+.btn-outline-primary {
+  color: #00ff95 !important;
+  border-color: #00ff95 !important;
+}
+
+.btn-outline-primary:hover {
+  background-color: rgba(0, 255, 149, 0.2) !important;
+  color: #00ff95 !important;
+}
+
+.btn-success {
+  background-color: #00ff95 !important;
+  border-color: #00ff95 !important;
+  color: #1a1a2e !important;
+}
+
+/* ====== Election Title ====== */
+.election-title {
+  color: #00ff95;
+  text-shadow: 0 0 10px rgba(0, 255, 149, 0.5);
+  margin-bottom: 2rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* ====== Responsive Adjustments ====== */
+@media (max-width: 991px) {
+  .category-section {
+    padding: 1.5rem;
+  }
+  
+  .candidate-card {
+    margin-bottom: 1rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .category-section {
+    padding: 1rem;
+  }
+  
+  .section-title {
+    font-size: 1.5rem;
+  }
+  
+  .position-title {
+    font-size: 1.25rem;
+  }
+  
+  .candidate-row {
+    margin-bottom: 1rem;
+  }
+  
+  .card-img-container,
+  .candidate-image {
+    height: 180px;
+  }
+}
+
+@media (max-width: 575px) {
+  .voting-interface {
+    padding: 1rem 0;
+  }
+  
+  .election-title {
+    font-size: 1.5rem;
+  }
+  
+  .section-title {
+    font-size: 1.25rem;
+  }
+  
+  .position-title {
+    font-size: 1.1rem;
+  }
+  
+  .card-img-container,
+  .candidate-image {
+    height: 160px;
+  }
+  
+  .submit-button {
+    width: 100%;
+    padding: 0.75rem 1rem;
+  }
+}

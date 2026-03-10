@@ -1,0 +1,135 @@
+.footer-section {
+  background-color: #111;
+  color: #fff;
+}
+
+.footer-social-icons a {
+  color: #0ff;
+  font-size: 1.5rem;
+  margin-right: 15px;
+  transition: color 0.3s ease;
+}
+
+.footer-social-icons a:hover {
+  color: #0f0; /* Neon green on hover */
+}
+
+.footer-section a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer-section a:hover {
+  /* color: #0f0; */
+  text-decoration: underline;
+}
+
+.hr-divider{
+  background: rgb(255, 196, 0);
+  opacity: 0.2;
+  height: 2px;
+
+}
+/* hr.bg-light {
+  opacity: 0.2;
+} */
+.footer-section {
+  background-color: #0d0d0d;
+  color: #f0f0f0;
+  padding: 60px 0 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+.footer-section h4 {
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+  color: #0ff;
+  text-shadow: 0 0 5px #0ff;
+}
+
+.footer-section p,
+.footer-section li {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+.footer-section a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer-section a:hover {
+  color: #0f0;
+  text-shadow: 0 0 5px #0f0;
+}
+
+/* Social Icons */
+.footer-social-icons a {
+  font-size: 1.6rem;
+  margin-right: 15px;
+  display: inline-block;
+  color: #0ff;
+  transition: all 0.3s ease-in-out;
+}
+
+.footer-social-icons a:hover {
+  color: #0f0;
+  transform: scale(1.2);
+  text-shadow: 0 0 10px #0f0;
+}
+
+/* Contact Info Icons */
+.footer-section svg {
+  margin-right: 10px;
+  color: #0ff;
+  vertical-align: middle;
+}
+
+/* Divider Line */
+hr.bg-light {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  margin: 40px 0 20px;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  text-align: center;
+  padding-top: 15px;
+  font-size: 0.9rem;
+  color: #777;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+.text-center{
+  /* font-style: italic; */
+  font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+/* Responsive Text Alignment */
+@media (max-width: 768px) {
+  .footer-section h4 {
+    text-align: center;
+  }
+
+  .footer-section p,
+  .footer-section li {
+    text-align: center;
+  }
+
+  .footer-social-icons {
+    text-align: center;
+    padding-top: 10px;
+  }
+}
+
+/* about us */
+.foot-header{
+  padding-top: 0%;
+  justify-content: center;
+}
+.powered p{
+  font-style: italic;
+  color: #0f0;
+}

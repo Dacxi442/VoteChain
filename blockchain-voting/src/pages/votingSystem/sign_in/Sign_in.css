@@ -1,0 +1,108 @@
+/* Overall body styling and reset */
+body {
+  background: #121212;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Full-width container with a linear gradient background */
+.sign-in-container {
+  min-height: 100vh;
+  padding-top: 10px; /* Adjust if you have a fixed navbar */
+  width: 100%;
+  background: linear-gradient(150deg, #010141, #000000);
+  position: relative;
+}
+
+/* Card styling with a dark gradient background */
+/* CSS */
+.sign-in-card {
+  border-radius: 10px;
+  background: linear-gradient(90deg, #000000, #01013b, #000000) !important;
+  border: 2px solid orange !important; 
+  color: #fff;
+}
+
+.wallet-connected span {
+  font-family: monospace; /* Makes address characters equally wide */
+  background: rgb(10, 189, 40);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* Header styling */
+.sign-in-card h3 {
+  color: #8a2be2;
+  text-shadow: 0 0 10px rgba(138, 43, 226, 0.8);
+}
+
+/* Input group styling */
+.input-group-text {
+  background: transparent;
+  border: 1px solid #8a2be2;
+  color: #8a2be2;
+}
+
+.form-control {
+  background: #9f3f3f;
+  color: #fff;
+  border: 1px solid #8a2be2;
+}
+
+.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Divider styling */
+.divider {
+  text-align: center;
+  margin: 20px 0;
+  position: relative;
+}
+
+.divider span {
+  background-color: #000;  /* Matches container's gradient base */
+  padding: 0 10px;
+  position: relative;
+  z-index: 1;
+  color: #fff;
+}
+
+.divider::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: #8a2be2;
+  z-index: 0;
+}
+
+/* Button styling */
+.btn-primary {
+  background: linear-gradient(45deg, #8a2be2, #6a0dad);
+  border: none;
+  box-shadow: 0 0 15px rgba(138, 43, 226, 0.8);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(45deg, #6a0dad, #8a2be2);
+  box-shadow: 0 0 20px rgba(138, 43, 226, 1);
+}
+/* Styling for the sign-in option */
+.signin-option {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.signin-option span {
+  color: #fff;
+}
+
+.signin-option a {
+  text-decoration: none;
+  color: #8a2be2;
+  font-weight: 500;
+}
